@@ -1,8 +1,7 @@
 # E-Commerce Sales Dashboard
 
 This project analyzes an e-commerce public dataset using Google BigQuery and visualizes the results with Looker Studio.
-
-![Dashboard](screenshots/dashboard.png)
+![E-Commerce Sales Dashboard](dashboard.png)
 
 ## Project Overview
 
@@ -26,7 +25,7 @@ The goal of this project was to build an end-to-end sales analytics workflow:
 
 - Total sales KPI
 - Total order KPI
-- Unique customer KPI
+- Customer analysis
 - Sales by product category
 - Sales by country
 - Top-selling products
@@ -42,9 +41,9 @@ Google BigQuery Public Dataset:
 
 ## SQL Files
 
-- `sql/create_dashboard_view.sql`
-- `sql/dashboard_kpis.sql`
-
+- `create_dashboard_view.sql`
+- `dashboard_kpis.sql`
+  
 ## Skills Demonstrated
 
 - SELECT
